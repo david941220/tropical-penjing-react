@@ -1,0 +1,22 @@
+:root {
+          /*COLORES*/
+    --color-primario: #2f5d50;
+    --color-secundario: #4e7a5a;
+    --color-fondp: #fafaf7;
+    --color-superficie: #f3efe7;
+    --color-texto: #2d2d2d;
+    --color-detalle: #b89b5e;
+
+         /*TIPOGRAFIA*/
+    --fuente-principal: "Segoe UI", sans-serif;
+
+          /*ESPACIOS*/
+    --espacio-xs: 0.5rem;
+    --espacio-sm: 1rem;
+    --espacio-md: 2rem;
+    --espacio-lg: 4rem;
+    --espacio-xl: 6rem;
+
+          /*BORDES*/
+    --radio: 10px
+}

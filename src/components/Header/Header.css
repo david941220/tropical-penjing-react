@@ -1,0 +1,92 @@
+.header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 60px;
+
+    background:var rgba( 250, 250, 247, .92); /*con estas 2 lienas de codigo el menu superior */
+    backdrop-filter: blur(10px);                 /*se torna transparente-difuminado al hacer scroll en la pagina*/
+
+    border-bottom:1px solid #ddd;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+}
+
+.logo h1{
+
+    margin:0;
+
+    color:var(--color-primario);
+
+    font-size:2rem;
+
+}
+
+.logo p{
+
+    margin-top:5px;
+
+    color:#666;
+
+    font-size:.9rem;
+
+}
+
+.nav{
+
+    display:flex;
+
+    gap:35px;
+
+}
+
+.nav a{
+
+    text-decoration:none;
+
+    color:var(--color-texto);
+
+    font-weight:600;
+
+    transition:.3s;
+
+    position:relative;
+
+}
+
+.nav a:hover{
+
+    color:var(--color-detalle);
+
+}
+
+.nav a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-6px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--color-detalle);
+
+    transition:.3s;
+
+}
+
+.nav a:hover::after{
+
+    width:100%;
+
+}

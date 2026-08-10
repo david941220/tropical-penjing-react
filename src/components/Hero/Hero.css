@@ -1,0 +1,89 @@
+.hero {
+
+    height: 90vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    position: relative;
+
+}
+
+/* Capa oscura */
+
+.hero::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background: linear-gradient(
+        rgba( 0, 0, 0, .35),  /*sombreado imagen*/ 
+        rgba(0, 0, 0, .35)    /*sombreado imagen*/ 
+    );
+
+}
+
+/* Contenido */
+
+.hero-content{
+
+    position:relative;
+
+    z-index:2;
+
+    text-align:center;
+
+    color:rgb(white);
+
+    max-width:800px;
+
+    padding:20px;
+
+    margin: auto;
+
+}
+
+.hero-content h1{
+    font-size: 4.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 25px;
+    text-shadow: 0 4px 18px rgba(10, 9, 9, 0.904); /*sombreado texto hero*/
+}
+
+.hero-content p{
+
+    font-size:1.35rem;
+    margin-bottom:45px;
+    line-height:1.8;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45); /*sombreado subtitulo o parrafo hero*/
+}
+
+.hero-content button{
+    background-color: var(--color-detalle);
+    color: white;    /*color texto boton interaccion hero*/
+    padding: 16px 38px;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all .35s ease;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .25); /*sombreado boton hero*/
+
+}
+
+.hero-content button:hover{
+    filter: brightness(1.08);
+
+}

@@ -1,0 +1,75 @@
+/* ===========================
+         RESET GENERAL
+=========================== */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===========================
+       ESTRUCTURA BASE
+=========================== */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+body {
+  font-family: var(--fuente-principal);
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ===========================
+          ENLACES
+=========================== */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===========================
+           BOTONES
+=========================== */
+
+button {
+  font: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+/* ===========================
+        IMÁGENES
+=========================== */
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ===========================
+       MODO OSCURO
+=========================== */
+
+@media (prefers-color-scheme: dark) {
+
+  body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+  }
+
+}
+
+html {
+  scroll-behavior: smooth; /*con esta linea se consiguen que los desplazamientos sean suaves*/
+}
